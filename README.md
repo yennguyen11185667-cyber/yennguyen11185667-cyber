@@ -12,4 +12,8 @@ Ask in Vietnamese, get the number, its definition and the SQL. It declines inste
 
 When does targeting the riskiest customers fail? A simulation study of churn against uplift models. *Python, experiment design*
 
+**🧮 [E-commerce SQL analysis](https://github.com/yennguyen11185667-cyber/ecommerce-sql-analysis)**
+
+Retention, RFM, product and channel analysis on a synthetic shop. *SQL*
+
 Nothing here uses data from an employer.
