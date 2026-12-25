@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Yen Nguyen 👋
 
-<!--
-**yennguyen11185667-cyber/yennguyen11185667-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BI / Data Analyst in e-commerce, based in Vietnam.** I like questions where the obvious answer might be wrong.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**💬 [Vietnamese BI assistant](https://github.com/yennguyen11185667-cyber/vietnamese-bi-assistant)** · [live demo](https://yennguyen11185667-cyber.github.io/vietnamese-bi-assistant/)
+
+Ask in Vietnamese, get the number, its definition and the SQL. It declines instead of guessing: 0 wrong numbers on 40 test questions. *Python, SQL, semantic layer*
+
+**🎯 [Retention decision lab](https://github.com/yennguyen11185667-cyber/retention-decision-lab)**
+
+When does targeting the riskiest customers fail? A simulation study of churn against uplift models. *Python, experiment design*
+
+Nothing here uses data from an employer.
